@@ -1,7 +1,7 @@
 Welcome to the Engine Control.
 
-The Engine Control works with NGEngine Shield.
+The Engine Control works with Engine Shield.
 
-# NGEngineShield
+# Engine Shield
 ![](https://github.com/bart4223/NGEngineControl/blob/main/docs/images/EngineShield.png)
 
