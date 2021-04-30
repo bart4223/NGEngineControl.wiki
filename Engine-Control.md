@@ -16,4 +16,4 @@ The Engine Control works with eNGine Shield.
 [Revision B0](https://www.youtube.com/watch?v=_-plH7bJFr8) <br>
 [Revision B1](https://youtu.be/zrJ5RDOiZ0Y) <br> 
 [Revision B2](https://youtu.be/j-PWZkvy12o) <br>
-![](https://github.com/bart4223/NGEngineControl/blob/main/samples/motoman/images/motomanB2.png)
+![](https://github.com/bart4223/NGEngineControl/blob/main/samples/motoman/images/motomanB1.png)
