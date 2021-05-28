@@ -22,4 +22,4 @@ The Engine Control works with eNGine Shield.
 #### Revision B3
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB3.png)
 #### Revision B4
-...comming soon
+...coming soon
