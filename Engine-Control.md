@@ -25,8 +25,8 @@ The Engine Control works with eNGine Shield.
 [Video](https://www.youtube.com/watch?v=bej2m6LzWiU) <br>
 #### Revision B5
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB5.png)
-##### Central Unit
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB5Central.png)
+##### Central Unit
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanCentalUnit.png)
 #### Revision B6
 ...coming soon
