@@ -22,6 +22,6 @@ Motoman is inspired by [B.A.R.T](https://github.com/bart4223/B.A.R.T).
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB6.png)
 ### The Dude
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanDude.png) <br>
-[Video](https://www.youtube.com/watch?v=VOEVCQSRNAs) <br>
+[The Dude at work](https://www.youtube.com/watch?v=VOEVCQSRNAs) <br>
 ## Revision B7
 ...coming soon
