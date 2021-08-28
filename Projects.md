@@ -16,7 +16,7 @@ Motoman is inspired by [B.A.R.T](https://github.com/bart4223/B.A.R.T).
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB5.png)
 ### Central Unit
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanCentalUnit.png)
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB5Central.png)
+![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB5Central.png) <br>
 [Video](https://www.youtube.com/watch?v=YjiYEUbdvz8) <br>
 ## Revision B6
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB6.png)
