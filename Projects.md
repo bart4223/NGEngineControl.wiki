@@ -1,6 +1,7 @@
 # Motoman
 Motoman is inspired by [B.A.R.T](https://github.com/bart4223/B.A.R.T).
-
+## Schema
+![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanSchema.png)
 ## Revision B0
 [Video](https://www.youtube.com/watch?v=_-plH7bJFr8) <br>
 ## Revision B1
