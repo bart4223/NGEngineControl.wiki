@@ -22,7 +22,7 @@ Motoman is inspired by [B.A.R.T](https://github.com/bart4223/B.A.R.T).
 ### Central Unit
 [Video](https://www.youtube.com/watch?v=YjiYEUbdvz8) <br>
 ### The Dude
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanDude.png)
+![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanDude.png) <br>
 [Video](https://www.youtube.com/watch?v=VOEVCQSRNAs) <br>
 ## Revision B7
 ...coming soon
