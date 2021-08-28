@@ -1,5 +1,3 @@
-#  Motoman
-
 # Motoman
 ### Revision B0
 [Video](https://www.youtube.com/watch?v=_-plH7bJFr8) <br>
