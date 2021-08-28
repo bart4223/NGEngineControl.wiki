@@ -26,6 +26,3 @@ Motoman is inspired by [B.A.R.T](https://github.com/bart4223/B.A.R.T).
 [Video](https://www.youtube.com/watch?v=VOEVCQSRNAs) <br>
 ## Revision B7
 ...coming soon
-
-# Buggy
-...the next big thing
