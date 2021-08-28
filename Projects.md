@@ -1,20 +1,22 @@
 # Motoman
-### Revision B0
+Motoman is inspired by ![](https://github.com/bart4223/B.A.R.T).
+
+## Revision B0
 [Video](https://www.youtube.com/watch?v=_-plH7bJFr8) <br>
-### Revision B1
+## Revision B1
 [Video](https://youtu.be/zrJ5RDOiZ0Y) <br> 
-### Revision B2
+## Revision B2
 [Video](https://youtu.be/j-PWZkvy12o) <br>
-### Revision B3
+## Revision B3
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB3.png)
-### Revision B4
+## Revision B4
 [Video](https://www.youtube.com/watch?v=bej2m6LzWiU) <br>
-### Revision B5
+## Revision B5
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB5.png)
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB5Central.png)
-#### Central Unit
+### Central Unit
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanCentalUnit.png)
-### Revision B6
+## Revision B6
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB6.png)
-### Revision B7
+## Revision B7
 ...coming soon
