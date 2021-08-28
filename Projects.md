@@ -15,4 +15,6 @@
 #### Central Unit
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanCentalUnit.png)
 ### Revision B6
+![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB6.png)
+### Revision B7
 ...coming soon
