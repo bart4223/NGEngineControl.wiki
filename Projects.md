@@ -1,5 +1,5 @@
 # Motoman
-Motoman is inspired by ![](https://github.com/bart4223/B.A.R.T).
+Motoman is inspired by [B.A.R.T](https://github.com/bart4223/B.A.R.T).
 
 ## Revision B0
 [Video](https://www.youtube.com/watch?v=_-plH7bJFr8) <br>
