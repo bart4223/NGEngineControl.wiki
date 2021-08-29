@@ -23,5 +23,8 @@ Motoman is inspired by [B.A.R.T](https://github.com/bart4223/B.A.R.T).
 ### The Dude
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanDude.png) <br>
 [The Dude at work](https://www.youtube.com/watch?v=VOEVCQSRNAs) <br>
-## Revision B7
-...coming soon
+## Intermediate
+[Video](https://www.youtube.com/watch?v=KNYyUl5XBCc)
+
+# Buggy
+Coming soon...
