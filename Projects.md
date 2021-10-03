@@ -27,4 +27,8 @@ Motoman is inspired by [B.A.R.T](https://github.com/bart4223/B.A.R.T).
 [Video](https://www.youtube.com/watch?v=KNYyUl5XBCc)
 
 # Buggy
+Buggy is a little autonom robot mobile.
+## Schema
+![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyMotionUnitSchema.png)
+## Revision C0
 Coming soon...
