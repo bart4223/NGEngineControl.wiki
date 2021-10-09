@@ -31,4 +31,6 @@ Buggy is a little autonom robot mobile.
 ## Schema
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyMotionUnitSchema.png)
 ## Revision C0
+![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC0.png) <br>
+## Revision C1
 Coming soon...
