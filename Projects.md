@@ -34,6 +34,6 @@ Buggy is a little autonom robot mobile.
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC0.png) <br>
 ## Revision C1
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC1.png) <br>
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC1a.png) <br>
+![The Dude check the buggy](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC1a.png) <br>
 ## Revision C2
 Coming soon...
