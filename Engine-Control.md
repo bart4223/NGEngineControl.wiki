@@ -12,5 +12,5 @@ The Engine Control works with eNGine Shield.
 
 # EngineMotionControl
 
-## Processing
+## Processing Schema
 ![](https://github.com/bart4223/NGEngineControl/blob/main/docs/images/NGMotionUnitControl.png)
