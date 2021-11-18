@@ -10,7 +10,9 @@ The Engine Control works with eNGine Shield.
 ## SotA
 ![](https://github.com/bart4223/NGEngineControl/blob/main/docs/images/EngineShield.png)
 
-# EngineMotionControl
+# Engine Motion Control
+
+The engine motion control empowered the buggy to move autonomously.
 
 ## Processing Schema
 ![](https://github.com/bart4223/NGEngineControl/blob/main/docs/images/NGMotionUnitControl.png)
