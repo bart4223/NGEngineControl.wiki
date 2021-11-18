@@ -9,3 +9,8 @@ The Engine Control works with eNGine Shield.
 
 ## SotA
 ![](https://github.com/bart4223/NGEngineControl/blob/main/docs/images/EngineShield.png)
+
+# EngineMotionControl
+
+## Processing
+![](https://github.com/bart4223/NGEngineControl/blob/main/docs/images/NGMotionUnitControl.png)
