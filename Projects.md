@@ -37,4 +37,6 @@ Buggy is a little autonom robot mobile.
 ### The Dude checks the flashing lights
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC1a.png) <br>
 ## Revision C2
+![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC2.png) <br>
+## Revision C3
 Coming soon...
