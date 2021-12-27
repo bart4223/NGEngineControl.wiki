@@ -40,5 +40,6 @@ Buggy is a little autonom robot mobile, works with Arduino MEGA 2560.
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC2.png) <br>
 ## Revision C3 with OLED
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC3.png) <br>
+[Video](https://www.youtube.com/watch?v=LMSmdTr8p2I)
 ## Revision C4
 Coming soon...
