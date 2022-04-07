@@ -48,7 +48,7 @@ Coming soon...
 My little irrigation system should water my bonsai.
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/irrigationsystem/images/bonsai.png) <br>
 
-## Revision D0
+## Revision D0 with dummy plant pot
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/irrigationsystem/images/irrigationsystemD0.png) <br>
 ## Revision D1
 Coming soon...
