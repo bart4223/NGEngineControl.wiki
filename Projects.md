@@ -44,7 +44,7 @@ Buggy is a little autonom robot mobile, works with Arduino MEGA 2560.
 ## Revision C4
 Coming soon...
 
-# Irrigation system
+# Irrigation System
 My little irrigation system should water my bonsai.
 
 ## Revision D0
