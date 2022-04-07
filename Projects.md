@@ -46,6 +46,7 @@ Coming soon...
 
 # Irrigation System
 My little irrigation system should water my bonsai.
+[](https://github.com/bart4223/NGEngineControl/blob/main/examples/irrigationsystem/images/bonsai.png) <br>
 
 ## Revision D0
 Coming soon...
