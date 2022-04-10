@@ -1,5 +1,5 @@
 # Motoman
-Motoman is inspired by [B.A.R.T](https://github.com/bart4223/B.A.R.T).
+[Motoman](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/motionunit/motionunit.ino) is inspired by [B.A.R.T](https://github.com/bart4223/B.A.R.T).
 ## Schema
 ![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanSchema.png)
 ## Revision B0
