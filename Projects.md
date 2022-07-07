@@ -25,7 +25,8 @@
 [The Dude at work](https://www.youtube.com/watch?v=VOEVCQSRNAs) <br>
 ## Intermediate
 [Video](https://www.youtube.com/watch?v=KNYyUl5XBCc)
-
+## Revision B7
+Coming soon...
 # Buggy
 [Buggy](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/buggy/buggy.ino) is a little autonom robot mobile, works with Arduino MEGA 2560.
 ## Schema
