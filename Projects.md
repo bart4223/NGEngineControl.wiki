@@ -9,48 +9,48 @@
 ## Revision B2
 [Video](https://youtu.be/j-PWZkvy12o) <br>
 ## Revision B3
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB3.png)
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanB3.png)
 ## Revision B4
 [Video](https://www.youtube.com/watch?v=bej2m6LzWiU) <br>
 ## Revision B5
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB5.png)
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanB5.png)
 ### Central Unit
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanCentalUnit.png)
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB5Central.png) <br>
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanCentalUnit.png)
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanB5Central.png) <br>
 [Video](https://www.youtube.com/watch?v=YjiYEUbdvz8) <br>
 ## Revision B6
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanB6.png)
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanB6.png)
 ### The Dude
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/motoman/images/motomanDude.png) <br>
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanDude.png) <br>
 [The Dude at work](https://www.youtube.com/watch?v=VOEVCQSRNAs) <br>
 ## Intermediate
 [Video](https://www.youtube.com/watch?v=KNYyUl5XBCc)
 ## Revision B7
 Coming soon...
 # Buggy
-[Buggy](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/buggy/buggy.ino) is a little autonom robot mobile, works with Arduino MEGA 2560.
+[Buggy](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/buggy/buggy.ino) is a little autonom robot mobile, works with Arduino MEGA 2560.
 ## Schema
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyMotionUnitSchema.png)
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/images/buggyMotionUnitSchema.png)
 ## Revision C0
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC0.png) <br>
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/images/buggyC0.png) <br>
 ## Revision C1
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC1.png) <br>
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/images/buggyC1.png) <br>
 ### The Dude checks the flashing lights
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC1a.png) <br>
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/images/buggyC1a.png) <br>
 ## Revision C2 with Ultrasonic
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC2.png) <br>
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/images/buggyC2.png) <br>
 ## Revision C3 with OLED
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/buggy/images/buggyC3.png) <br>
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/images/buggyC3.png) <br>
 [Video](https://www.youtube.com/watch?v=LMSmdTr8p2I)
 ## Revision C4
 Coming soon...
 
 # Irrigation System
-My little [irrigation system](https://github.com/bart4223/NGEngineControl/blob/main/examples/irrigationsystem/irrigationsystem/irrigationsystem.ino) should water my bonsai.
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/irrigationsystem/images/bonsai.png) <br>
+My little [irrigation system](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/irrigationsystem/irrigationsystem.ino) should water my bonsai.
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/images/bonsai.png) <br>
 ## Revision D0 with dummy plant pot
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/irrigationsystem/images/irrigationsystemD0.png) <br>
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/images/irrigationsystemD0.png) <br>
 ## Revision D1
-![](https://github.com/bart4223/NGEngineControl/blob/main/examples/irrigationsystem/images/irrigationsystemD1.png) <br>
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/images/irrigationsystemD1.png) <br>
 ## Revision D2
 Coming soon...
