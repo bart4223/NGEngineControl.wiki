@@ -54,3 +54,10 @@ My little [irrigation system](https://github.com/bart4223/NGEngineControl/blob/m
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/images/irrigationsystemD1.png) <br>
 ## Revision D2
 Coming soon...
+
+# Current Measurement
+Simple [current measurement](https://github.com/bart4223/NGEngineControl/blob/main/projects/currentmeasurement/currentmeasurement/currentmeasurement.ino) runs with Arduino Nano.
+## Revision E0
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/currentmeasurement/images/currentmeasurementE0.png) <br>
+## Revision E1
+Coming soon...
