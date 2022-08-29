@@ -63,7 +63,7 @@ Simple [current measurement](https://github.com/bart4223/NGEngineControl/blob/ma
 Coming soon...
 
 # Speedy
-Little remote controlled car [speedy](https://github.com/bart4223/NGEngineControl/blob/main/projects/speedy/speedy/speedy.ino) powered by Arduino Mega.
+Little remote controlled car [speedy](https://github.com/bart4223/NGEngineControl/blob/main/projects/speedy/speedy/speedy.ino) is powered by Arduino Mega.
 ## Revision F0
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/speedy/images/speedyF0.png) <br>
 ## Revision F1
