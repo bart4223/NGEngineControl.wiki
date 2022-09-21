@@ -68,3 +68,10 @@ Little remote controlled car [speedy](https://github.com/bart4223/NGEngineContro
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/speedy/images/speedyF0.png) <br>
 ## Revision F1
 Coming soon...
+
+# Wireless Remote Control
+The wireless remote control is build for controlling Speedy. The firmware for the remote control is powered by Arduino Nano.
+## Revision G0
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/wirelessremotecontrol/images/WirelessRemoteG0.png) <br>
+## Revision G1
+Coming soon...
