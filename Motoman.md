@@ -1,29 +1,28 @@
-# Motoman
 [Motoman](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/toolunit/toolunit.ino) is inspired by [B.A.R.T](https://github.com/bart4223/B.A.R.T).
-## Schema
+# Schema
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanSchema.png)
-## Revision B0
+# Revision B0
 [Video](https://www.youtube.com/watch?v=_-plH7bJFr8) <br>
-## Revision B1
+# Revision B1
 [Video](https://youtu.be/zrJ5RDOiZ0Y) <br> 
-## Revision B2
+# Revision B2
 [Video](https://youtu.be/j-PWZkvy12o) <br>
-## Revision B3
+# Revision B3
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanB3.png)
-## Revision B4
+# Revision B4
 [Video](https://www.youtube.com/watch?v=bej2m6LzWiU) <br>
-## Revision B5
+# Revision B5
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanB5.png)
-### Central Unit
+# Central Unit
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanCentalUnit.png)
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanB5Central.png) <br>
 [Video](https://www.youtube.com/watch?v=YjiYEUbdvz8) <br>
-## Revision B6
+# Revision B6
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanB6.png)
-### The Dude
+## The Dude
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/motoman/images/motomanDude.png) <br>
 [The Dude at work](https://www.youtube.com/watch?v=VOEVCQSRNAs) <br>
-## Intermediate
+# Intermediate
 [Video](https://www.youtube.com/watch?v=KNYyUl5XBCc)
-## Revision B7
+# Revision B7
 Coming soon...
