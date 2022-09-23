@@ -2,4 +2,6 @@ The wireless remote control is build for controlling Speedy. The firmware for th
 # Revision G0
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/wirelessremotecontrol/images/WirelessRemoteG0.png) <br>
 # Revision G1
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/wirelessremotecontrol/images/WirelessRemoteG1.png) <br>
+# Revision G2
 Coming soon...
