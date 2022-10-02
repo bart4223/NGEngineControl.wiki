@@ -4,4 +4,8 @@ The [Wireless Remote Control](https://github.com/bart4223/NGEngineControl/blob/m
 # Revision G1
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/wirelessremotecontrol/images/WirelessRemoteG1.png) <br>
 # Revision G2
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/wirelessremotecontrol/images/WirelessRemoteG2.png) <br>
+# Revision G3
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/wirelessremotecontrol/images/WirelessRemoteG3.png) <br>
+# Revision G4
 Coming soon...
