@@ -1,6 +1,6 @@
 Welcome to the NG Engine Control.
 
-The NG Engine Control works with eNGine Shield.
+The Engine Control works with eNGine Shield.
 
 # eNGine Shield
 
