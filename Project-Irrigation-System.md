@@ -7,4 +7,4 @@ My little [irrigation system](https://github.com/bart4223/NGEngineControl/blob/m
 works now with Arduino Uno.
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/images/irrigationsystemD1.png) <br>
 # Revision D2
-Coming soon...
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/images/irrigationsystemD2.png) <br>
