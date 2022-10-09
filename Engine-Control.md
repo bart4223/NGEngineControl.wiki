@@ -12,7 +12,8 @@ The Engine Control works with eNGine Shield.
 
 # Engine Motion Control
 
-The engine motion control empowered the [buggy](https://github.com/bart4223/NGEngineControl/wiki/Project-buggy) to move autonomously.
+The engine motion control empowered the [buggy](https://github.com/bart4223/NGEngineControl/wiki/Project-buggy) to move autonomously and 
+allows the [speedy](https://github.com/bart4223/NGEngineControl/wiki/Project-speedy) to drive with wireless remote control.
 
 ## Processing Schema
 ![](https://github.com/bart4223/NGEngineControl/blob/main/docs/images/NGMotionUnitControl.png)
