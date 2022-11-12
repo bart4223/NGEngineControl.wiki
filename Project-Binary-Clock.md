@@ -1,4 +1,4 @@
-The [Binary Clock](https://github.com/bart4223/NGEngineControl/blob/main/projects/binaryclock/binaryclock/binaryclock.ino) visualize the time in binary with an real time clock module. The firmware for the binary is powered by Arduino Uno.
+The [Binary Clock](https://github.com/bart4223/NGEngineControl/blob/main/projects/binaryclock/binaryclock/binaryclock.ino) visualize the time in binary with an real time clock module. The firmware for the binary clock is powered by Arduino Uno.
 # Revision H0
 ## The Dude controls the color with two buttons
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/binaryclock/images/BinaryClockH0.png) <br>
