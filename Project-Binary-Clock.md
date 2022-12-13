@@ -3,4 +3,6 @@ The [Binary Clock](https://github.com/bart4223/NGEngineControl/blob/main/project
 ## The Dude controls the color with two buttons
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/binaryclock/images/BinaryClockH0.png) <br>
 # Revision H1
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/binaryclock/images/BinaryClockH1.png) <br>
+# Revision H2
 Coming soon...
