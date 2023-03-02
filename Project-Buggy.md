@@ -9,8 +9,7 @@
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/images/buggyC1a.png) <br>
 # Revision C2 with Ultrasonic
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/images/buggyC2.png) <br>
-# Revision C3 with OLED
+# [Revision C3 with OLED](https://www.youtube.com/watch?v=LMSmdTr8p2I)
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/images/buggyC3.png) <br>
-[Video](https://www.youtube.com/watch?v=LMSmdTr8p2I)
 # Revision C4
 Coming soon...
