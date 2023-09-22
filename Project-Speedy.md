@@ -4,7 +4,7 @@ Little remote controlled car [speedy](https://github.com/bart4223/NGEngineContro
 # Revision F1
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/speedy/images/speedyF1.png) <br>
 # Revision F2
-## The Dude fixes the engine.
+## The Dude fix's the engine.
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/speedy/images/speedyF2.png) <br>
 # Revision F3
 Coming soon...
