@@ -1,6 +1,6 @@
 My little [irrigation system](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/irrigationsystem/irrigationsystem.ino) should water my bonsai (March 2022). <br><br>
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/images/bonsai.png) <br>
-My bonsai after repeated use of [irrigation system](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/irrigationsystem/irrigationsystem.ino) (February 2025). <br>
+My bonsai after repeated use of [irrigation system](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/irrigationsystem/irrigationsystem.ino) (February 2025). <br><br>
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/images/bonsai01.png) <br>
 # Revision D0 with dummy plant pot
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/irrigationsystem/images/irrigationsystemD0.png) <br>
