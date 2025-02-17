@@ -1,4 +1,4 @@
-[Buggy](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/buggy/buggy.ino) is a little autonom robot mobile, works with Arduino MEGA 2560.
+[Buggy](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/buggy/buggy.ino) is a little autonom robot mobile, works with [Arduino Mega](https://store.arduino.cc/products/arduino-mega-2560-rev3).
 # Schema
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/buggy/images/buggyMotionUnitSchema.png)
 # Revision C0
