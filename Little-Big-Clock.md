@@ -1,0 +1,1 @@
+This tiny project implements an cool dot matrix clock powered by (Arduino Nano)[https://store.arduino.cc/en-de/collections/nano-family/products/arduino-nano].
