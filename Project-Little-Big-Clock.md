@@ -14,7 +14,7 @@ This tiny project implements an cool [Dot Matrix Clock](https://github.com/bart4
 
 # Revision O0
 
-## with [ZX81-Font](https://de.wikipedia.org/wiki/Sinclair_ZX81)
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/littlebigclock/images/LittleBigClockO0.png) <br>
 
+## with [ZX81-Font](https://de.wikipedia.org/wiki/Sinclair_ZX81)
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/littlebigclock/images/LittleBigClockO0_2.png) <br>
