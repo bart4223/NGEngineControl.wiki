@@ -10,4 +10,6 @@ This tiny project implements an cool [Dot Matrix Clock](https://github.com/bart4
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/littlebigclock/images/LittleBigClockMainBoard.png) <br>
 
 # Revision O0
-Coming soon...
+
+## Schell
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/littlebigclock/images/LittleBigClockShell.png) <br>
