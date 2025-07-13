@@ -14,3 +14,5 @@ This tiny project implements an cool [Dot Matrix Clock](https://github.com/bart4
 
 # Revision O0
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/littlebigclock/images/LittleBigClockO0.png) <br>
+
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/littlebigclock/images/LittleBigClockO0_2.png) <br>
