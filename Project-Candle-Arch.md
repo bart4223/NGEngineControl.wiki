@@ -1,4 +1,4 @@
-The beautiful [candle arch](https://github.com/bart4223/NGEngineControl/blob/main/projects/candlearch/candlearch/candlearch.ino) runs with [Arduino Nano](https://store.arduino.cc/products/arduino-nano?srsltid=AfmBOorjmGxxB0Sz2Ehz_sh8p_dQWIKGyCP3Z51CoF9ZDr6QSUZSI2Lu).
+The beautiful [candle arch](https://github.com/bart4223/NGEngineControl/blob/main/projects/candlearch/candlearch/candlearch.ino) like XMAS diorama runs with [Arduino Nano](https://store.arduino.cc/products/arduino-nano?srsltid=AfmBOorjmGxxB0Sz2Ehz_sh8p_dQWIKGyCP3Z51CoF9ZDr6QSUZSI2Lu).
 # Main Board
 ## Schema
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/candlearch/images/CandleArchMainBoardSchema.png) <br>
