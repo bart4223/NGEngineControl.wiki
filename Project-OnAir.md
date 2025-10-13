@@ -7,4 +7,7 @@ This funny project implemented a little [semaphore](https://github.com/bart4223/
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/onair/images/OnAirMainboard.png) <br>
 
 ## Revision P0
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/onair/images/OnAirP0.png) <br>
+
+## Revision P1
 Coming soon...
