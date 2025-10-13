@@ -3,5 +3,8 @@ This funny project implemented a little [semaphore](https://github.com/bart4223/
 ## Display
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/onair/images/OnAirDisplay.png) <br>
 
+## Mainboard
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/onair/images/OnAirMainboard.png) <br>
+
 ## Revision P0
 Coming soon...
