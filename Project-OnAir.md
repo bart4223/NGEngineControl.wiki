@@ -4,6 +4,9 @@ This funny project implemented a little [semaphore](https://github.com/bart4223/
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/onair/images/OnAirDisplay.png) <br>
 
 ## Mainboard
+### Schema
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/onair/images/OnAirMainboardSchema.png) <br>
+### Implementation
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/onair/images/OnAirMainboard.png) <br>
 
 ## Revision P0
