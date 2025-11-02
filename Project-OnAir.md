@@ -13,4 +13,4 @@ This funny project implemented a little [semaphore](https://github.com/bart4223/
 ![](https://github.com/bart4223/NGEngineControl/blob/main/projects/onair/images/OnAirP0.png) <br>
 
 ## Revision P1
-Coming soon...
+![](https://github.com/bart4223/NGEngineControl/blob/main/projects/onair/images/OnAirP1.png) <br>
